@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Deepika">
+    <title>Deepika | About</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="display: flex; flex-direction: column; min-height: 100vh;">
+
+    <header>
+        <div class="container nav-container">
+            <nav>
+                <div class="logo">Deepika</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="certifications.html">Certifications</a></li>
+                </ul>
+                <div class="hamburger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main style="flex: 1;">
+        <section class="container" style="width: 100%;">
+            <div class="fade-in">
+                <h1 class="title">About Me</h1>
+                <p class="subtitle">Discover my journey and professional background.</p>
+            </div>
+            
+            <div class="fade-in" style="max-width: 800px; margin-top: 2rem;">
+                <p style="margin-bottom: 1.5rem; font-size: 1.1rem; line-height: 1.8;">
+                    Welcome to my portfolio! I am a driven and detail-oriented professional with a passion for excellence and continuous learning. Over the years, I have honed my skills across various domains, always striving to deliver high-quality and impactful results.
+                </p>
+                <p style="margin-bottom: 2.5rem; font-size: 1.1rem; line-height: 1.8;">
+                    I believe in the power of dedication and creativity to solve complex problems. Whether working independently or collaborating with a team, I bring a unique perspective and an unwavering commitment to success. When I'm not working, I enjoy exploring new ideas, staying updated with industry trends, and further refining my craft.
+                </p>
+            </div>
+
+            <!-- Resume Section -->
+            <div class="fade-in resume-card" id="resume-section">
+                <div class="resume-card-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                        <polyline points="14 2 14 8 20 8"/>
+                        <line x1="16" y1="13" x2="8" y2="13"/>
+                        <line x1="16" y1="17" x2="8" y2="17"/>
+                        <polyline points="10 9 9 9 8 9"/>
+                    </svg>
+                </div>
+                <div class="resume-card-content">
+                    <h2>My Resume</h2>
+                    <p>View or download my professional resume to learn more about my experience, skills, and qualifications.</p>
+                    <div class="resume-card-buttons">
+                        <a href="assets/resume.pdf" target="_blank" class="btn btn-primary" id="view-resume-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px;"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            View Resume
+                        </a>
+                        <a href="assets/resume.pdf" download class="btn" id="download-resume-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            Download
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Deepika. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
